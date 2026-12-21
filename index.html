@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover" />
+  <title>Island Strike · Battle Royale</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="game"></div>
+  <div id="hud">
+    <div class="topbar">
+      <div class="brand">ISLAND STRIKE <span>ALPHA</span></div>
+      <div class="status"><b id="alive">12</b> ALIVE <i></i><b id="timer">02:00</b> ZONE</div>
+    </div>
+    <div class="crosshair"><span></span></div>
+    <div class="bottom-left">
+      <div class="health-row"><div class="label">HP</div><div class="bar"><div id="healthFill"></div></div><b id="healthText">100</b></div>
+      <div class="ammo"><b id="ammoText">30</b> <span>/ 120</span></div>
+    </div>
+      <div class="bottom-right"><div class="weapon">M4A1 <span>RIFLE</span></div><div class="hint">WASD MOVE · SPACE JUMP · MOUSE AIM · CLICK FIRE · R RELOAD</div></div>
+    <div id="message" class="message">DROP ZONE: ISLAND STRIKE</div>
+  </div>
+  <div id="mobileControls" aria-label="移动端控制">
+    <div id="joystick" class="joystick"><div id="stick"></div></div>
+    <div class="mobile-actions"><button id="jumpBtn">JUMP</button><button id="fireBtn">FIRE</button><button id="reloadBtn">RELOAD</button></div>
+  </div>
+  <div id="startScreen" class="overlay">
+    <div class="panel"><div class="eyebrow">OPERATION · 01</div><h1>ISLAND<br><em>STRIKE</em></h1><p>最后幸存者训练场。进入安全区，清除所有敌人。</p><button id="startBtn">ENTER BATTLE</button><small>桌面：WASD 移动 · 鼠标瞄准 · 左键射击<br>移动端：左侧摇杆移动 · 右侧 FIRE 射击</small></div>
+  </div>
+  <div id="endScreen" class="overlay hidden"><div class="panel"><div id="endEyebrow" class="eyebrow">MISSION COMPLETE</div><h2 id="endTitle">WINNER WINNER</h2><p id="endCopy">岛屿已清空。</p><button id="againBtn">PLAY AGAIN</button></div></div>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
+  <script src="game.js"></script>
+</body>
+</html>
